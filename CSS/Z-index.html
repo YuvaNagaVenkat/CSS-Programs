@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    #container{
+      position:static;
+    }
+    #box1,#box2{
+      position:relative;
+      border:3px solid black;
+      width:100px;
+      height:100px;
+      text-align:center;
+      font-size:25px;
+    }
+    #box1{
+      background-color:red;
+      left:20px;
+      top:60px;
+      z-index:5;
+    }
+    #box2{
+      background-color:aquamarine;
+      left:60px;
+      top:20px;
+      z-index:3;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div id="box1">Z-index1</div>
+    <div id="box2">Z-index2</div>
+  </div>
+</body>
+</html>
